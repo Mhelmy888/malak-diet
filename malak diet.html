@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="Malak Diet"/>
+<meta name="theme-color" content="#1a0a12"/>
+<title>Malak's Diet 🌸</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAEzUlEQVR42u3S6ZIVRRCA0Xor95UZnw4RERFhgGER8bHc9wUVF7a0hTDQCJm4d+p2d2XVqYivA37M7a7MU0qjJ944GWq74jw5D/dPhvoOYAEOssAGWWCDrIFgP9x/M6SamsH8YPoYaReBLLBhFtQwq0fUhqxuUD/YPxXSGu0c8/29UyGtGcyCGmZ1jdoA1Q1ow1M3qO/vvRVSy20F+t70B1LLwawxURuUugFtSOoKtQGpG9D39k6HlLH/BX33xOmQMgaz+kZtIAJaAlqaGfTdE2+H1EOPQP85/UPqIaAFtAS0BLR0LNBnQuqhR6D/eP1MSD0Es4CWgN5hSxxzyDMHoDtYphk8FfQ7ka3llmkG2WyU36dHtpY87p/LBtDJljry3YEGGmig213sqPcGusPljnjnY4I+G9lab7nu3Hrlt9fORrbWPO7bdkA3vuSR7go00EADnWfRo9wT6EaOOzYJ+t3IVjvLdsfWKnemR7Zqz50dgmnxfru8ZzYbw4JuFfWuvwlooIEGOifo1lDP8S1AA73K8uf6jgFBn4ts1S9pt7/3tN9d8k5z3S2bjfLrq+ciW7Vnjt886rfnvs+c98pmA2igge4R9Fqo534n0AODXhr1Eu8CGmigc4N+L7JVv6R5f3+T9yzxjiVm1Vrll+mRrdqzxDuOetecv73GrFoKaKCBHgH0XPCWxAw00LOiXhoz0EADnR/0+chW/ZKWfd8uT+uzWrvy8yvnI1u1Z4137uJkmdWaAQ000COCXht1tlkBnWRJmTADDTTQ+UG/H9mqX9K678/0rdlslNvTI1u1p4VvyPKd2WwADTTQQM+PurdZAZ1kSS1jBhpooPODvhDZql9SW9/T8rdls1F+evlCZKv2ZLyzWW0W0EADbUlmBbQlmRXQlmRWW4O+GNmqX9LFYRptVuXH6ZGt2pPxzma1WUADDbQlmRXQlmRWQFuSWW0N+iCyVb+kg2EabVblh5cOIlu1J+OdzWqzgAYaaEsyK6AtyayAtiSz2hr0pchW/ZIuDdNosyrfT49s1Z6MdzarzQIaaKAtyayAtiSzAtqSzGpr0JcjW/VLujxMo82qfPfi5chW7cl4Z7PaLKCBBtqSzApoSzIroC3JrLYGfSWyVb+kK8M02qzKt9MjW7Un453NarOABhpoSzIroC3JrIC2JLPaGvRhZKt+SYfDNNqsyjcvHEa2ak/GO5vVZgENNNCWZFZAW5JZAW1JZrU16KuRrfolXR2m0WZVvp4e2ao9Ge9sVpsFNNBAW5JZAW1JZgW0JZnV1qCvRbbql3RtmEabVfnq+WuRrdqT8c5mtVlAAw20JZkV0JZkVkBbklltDfp6ZKt+SdeHabRZlS+nR7ZqT8Y7m9VmAQ000BLQ0hKg/z4Goc5A3wiphx6B/uK5GyH1ENACWgJaAlo6FugPQuqh8s/5fPqPlLny72MgAloCWloANNTqCvNj0DdDylh52vns2ZshZaocdQxIXYGGWl1hBlrdgYZaXWF+DPrDkFqubHs+nf5IarFy3GN46gYz0OoONNTqCjPU6g7zE9S3QlqjMtf55JlbIS1ZmfsYsrrBDLW6wwy1usMMtrqD/F/UH4VUU2nxfDx9mLRNJcOxKHUBGWx1CRlsdQkZcICXPH8BtqOiaxxTqEQAAAAASUVORK5CYII="/>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAEzUlEQVR42u3S6ZIVRRCA0Xor95UZnw4RERFhgGER8bHc9wUVF7a0hTDQCJm4d+p2d2XVqYivA37M7a7MU0qjJ944GWq74jw5D/dPhvoOYAEOssAGWWCDrIFgP9x/M6SamsH8YPoYaReBLLBhFtQwq0fUhqxuUD/YPxXSGu0c8/29UyGtGcyCGmZ1jdoA1Q1ow1M3qO/vvRVSy20F+t70B1LLwawxURuUugFtSOoKtQGpG9D39k6HlLH/BX33xOmQMgaz+kZtIAJaAlqaGfTdE2+H1EOPQP85/UPqIaAFtAS0BLR0LNBnQuqhR6D/eP1MSD0Es4CWgN5hSxxzyDMHoDtYphk8FfQ7ka3llmkG2WyU36dHtpY87p/LBtDJljry3YEGGmig213sqPcGusPljnjnY4I+G9lab7nu3Hrlt9fORrbWPO7bdkA3vuSR7go00EADnWfRo9wT6EaOOzYJ+t3IVjvLdsfWKnemR7Zqz50dgmnxfru8ZzYbw4JuFfWuvwlooIEGOifo1lDP8S1AA73K8uf6jgFBn4ts1S9pt7/3tN9d8k5z3S2bjfLrq+ciW7Vnjt886rfnvs+c98pmA2igge4R9Fqo534n0AODXhr1Eu8CGmigc4N+L7JVv6R5f3+T9yzxjiVm1Vrll+mRrdqzxDuOetecv73GrFoKaKCBHgH0XPCWxAw00LOiXhoz0EADnR/0+chW/ZKWfd8uT+uzWrvy8yvnI1u1Z4137uJkmdWaAQ000COCXht1tlkBnWRJmTADDTTQ+UG/H9mqX9K678/0rdlslNvTI1u1p4VvyPKd2WwADTTQQM+PurdZAZ1kSS1jBhpooPODvhDZql9SW9/T8rdls1F+evlCZKv2ZLyzWW0W0EADbUlmBbQlmRXQlmRWW4O+GNmqX9LFYRptVuXH6ZGt2pPxzma1WUADDbQlmRXQlmRWQFuSWW0N+iCyVb+kg2EabVblh5cOIlu1J+OdzWqzgAYaaEsyK6AtyayAtiSz2hr0pchW/ZIuDdNosyrfT49s1Z6MdzarzQIaaKAtyayAtiSzAtqSzGpr0JcjW/VLujxMo82qfPfi5chW7cl4Z7PaLKCBBtqSzApoSzIroC3JrLYGfSWyVb+kK8M02qzKt9MjW7Un453NarOABhpoSzIroC3JrIC2JLPaGvRhZKt+SYfDNNqsyjcvHEa2ak/GO5vVZgENNNCWZFZAW5JZAW1JZrU16KuRrfolXR2m0WZVvp4e2ao9Ge9sVpsFNNBAW5JZAW1JZgW0JZnV1qCvRbbql3RtmEabVfnq+WuRrdqT8c5mtVlAAw20JZkV0JZkVkBbklltDfp6ZKt+SdeHabRZlS+nR7ZqT8Y7m9VmAQ000BLQ0hKg/z4Goc5A3wiphx6B/uK5GyH1ENACWgJaAlo6FugPQuqh8s/5fPqPlLny72MgAloCWloANNTqCvNj0DdDylh52vns2ZshZaocdQxIXYGGWl1hBlrdgYZaXWF+DPrDkFqubHs+nf5IarFy3GN46gYz0OoONNTqCjPU6g7zE9S3QlqjMtf55JlbIS1ZmfsYsrrBDLW6wwy1usMMtrqD/F/UH4VUU2nxfDx9mLRNJcOxKHUBGWx1CRlsdQkZcICXPH8BtqOiaxxTqEQAAAAASUVORK5CYII="/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: Georgia, serif;
+    background: #120008;
+    color: #fdf0f5;
+    min-height: 100vh;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: max(env(safe-area-inset-top), 20px) 16px env(safe-area-inset-bottom, 20px);
+  }
+  button { font-family: Georgia, serif; cursor: pointer; }
+  body::before {
+    content: '';
+    position: fixed; top: -100px; left: 50%; transform: translateX(-50%);
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, #ff6eb433 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+  .content { position: relative; z-index: 1; }
+  .header { margin-bottom: 24px; text-align: center; }
+  .header-icon { font-size: 38px; margin-bottom: 6px; }
+  .header-label { font-size: 11px; letter-spacing: 4px; color: #ff6eb4; text-transform: uppercase; margin-bottom: 6px; }
+  .header-row { display: flex; justify-content: space-between; align-items: center; }
+  .header-title { font-size: 30px; font-weight: 900; letter-spacing: -1px; color: #fff; }
+  .header-sub { font-size: 12px; color: #c084a0; margin-top: 4px; }
+  .reset-btn { background: transparent; border: 1px solid #3a1a2a; color: #c084a0; font-size: 11px; padding: 5px 12px; border-radius: 8px; letter-spacing: 1px; }
+  .toggle { display: flex; background: #1e0a14; border-radius: 12px; padding: 4px; margin-bottom: 20px; gap: 4px; }
+  .toggle-btn { flex: 1; padding: 10px 8px; border: none; border-radius: 9px; font-size: 13px; transition: all 0.2s; }
+  .toggle-btn.active { background: linear-gradient(135deg, #ff6eb4, #ff3d8b); color: #fff; font-weight: 700; }
+  .toggle-btn.inactive { background: transparent; color: #7a4060; }
+  .progress-card { background: linear-gradient(135deg, #1e0a14, #2a0f1c); border-radius: 20px; padding: 20px; margin-bottom: 20px; border: 1px solid #3a1525; }
+  .progress-label { display: flex; justify-content: space-between; margin-bottom: 8px; }
+  .progress-label span { font-size: 12px; color: #c084a0; letter-spacing: 1px; text-transform: uppercase; }
+  .progress-bar-bg { background: #2a0f1c; border-radius: 99px; height: 10px; overflow: hidden; margin-bottom: 8px; border: 1px solid #3a1525; }
+  .progress-bar-fill { height: 100%; border-radius: 99px; transition: width 0.5s ease; background: linear-gradient(90deg, #ff6eb4, #ff3d8b); }
+  .cal-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 14px; }
+  .cal-consumed { font-size: 26px; font-weight: 900; color: #ff6eb4; }
+  .cal-target { font-size: 14px; color: #7a4060; }
+  .remaining-box { border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  .remaining-box.positive { background: #ff6eb418; border: 1px solid #ff6eb433; }
+  .remaining-box.negative { background: #ff3d8b18; border: 1px solid #ff3d8b33; }
+  .remaining-label { font-size: 12px; color: #c084a0; }
+  .remaining-val { font-weight: 700; font-size: 16px; }
+  .remaining-val.positive { color: #ff6eb4; }
+  .remaining-val.negative { color: #ff3d8b; }
+  .macros-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .macro-box { background: #1a0810; border-radius: 10px; padding: 10px; text-align: center; border: 1px solid #2a1020; }
+  .macro-val { font-size: 16px; font-weight: 800; }
+  .macro-label { font-size: 9px; color: #7a4060; text-transform: uppercase; letter-spacing: 1px; margin-top: 1px; }
+  .macro-target { font-size: 9px; color: #3a1525; margin-top: 2px; }
+  .macro-bar-bg { background: #2a0f1c; border-radius: 99px; height: 3px; margin-top: 6px; overflow: hidden; }
+  .macro-bar-fill { height: 100%; border-radius: 99px; transition: width 0.4s ease; }
+  .meals { display: flex; flex-direction: column; gap: 10px; }
+  .meal-card { background: linear-gradient(135deg, #1e0a14, #220d18); border-radius: 16px; overflow: hidden; border: 1px solid #2a1020; transition: border-color 0.25s, opacity 0.25s; }
+  .meal-card.done { opacity: 0.75; }
+  .meal-row { display: flex; align-items: center; padding: 14px 16px; gap: 12px; }
+  .check-btn { width: 36px; height: 36px; border-radius: 50%; border: 2px solid #3a1525; background: transparent; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.2s; font-size: 16px; color: #fff; }
+  .meal-info { flex: 1; cursor: pointer; }
+  .meal-name-row { display: flex; align-items: center; gap: 8px; }
+  .meal-emoji { font-size: 16px; }
+  .meal-name { font-weight: 700; font-size: 15px; color: #fdf0f5; }
+  .meal-name.done { text-decoration: line-through; color: #5a2a40; }
+  .meal-time { font-size: 11px; color: #7a4060; margin-top: 2px; }
+  .meal-cal { text-align: right; cursor: pointer; }
+  .meal-cal-val { font-weight: 800; font-size: 15px; }
+  .meal-cal-val.done { color: #5a2a40 !important; }
+  .meal-protein { font-size: 10px; color: #7a4060; }
+  .expand-arrow { color: #7a4060; font-size: 11px; padding: 4px; transition: transform 0.2s; cursor: pointer; }
+  .expand-arrow.open { transform: rotate(180deg); }
+  .meal-items { padding: 0 16px 14px; border-top: 1px solid #2a1020; }
+  .meal-item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #1e0a14; align-items: center; }
+  .meal-item:last-child { border-bottom: none; }
+  .item-name { font-size: 12px; color: #c084a0; flex: 1; }
+  .item-macros { display: flex; gap: 10px; font-size: 10px; }
+  .done-banner { margin-top: 20px; background: linear-gradient(135deg, #ff6eb418, #ff3d8b18); border: 1px solid #ff6eb444; border-radius: 14px; padding: 20px; text-align: center; }
+  .done-icon { font-size: 28px; margin-bottom: 6px; }
+  .done-title { font-weight: 700; color: #ff6eb4; font-size: 16px; }
+  .done-sub { font-size: 12px; color: #c084a0; margin-top: 4px; }
+  .tips-card { margin-top: 16px; background: linear-gradient(135deg, #1e0a14, #220d18); border-radius: 16px; padding: 18px; border: 1px solid #2a1020; }
+  .tips-title { font-size: 11px; letter-spacing: 3px; color: #7a4060; text-transform: uppercase; margin-bottom: 14px; }
+  .tip-row { display: flex; gap: 12px; margin-bottom: 10px; align-items: flex-start; }
+  .tip-icon { font-size: 15px; flex-shrink: 0; }
+  .tip-text { font-size: 12px; color: #c084a0; line-height: 1.5; }
+  .footer { text-align: center; margin-top: 24px; font-size: 10px; color: #3a1525; letter-spacing: 3px; padding-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="content">
+
+<div class="header">
+  <div class="header-icon">🌸</div>
+  <div class="header-label">Daily Tracker</div>
+  <div class="header-row">
+    <h1 class="header-title">Malak's Diet</h1>
+    <button class="reset-btn" onclick="resetAll()">RESET</button>
+  </div>
+  <div class="header-sub">45kg · Gain weight · 3000+ kcal 💕</div>
+</div>
+
+<div class="toggle">
+  <button class="toggle-btn active" id="btn-day" onclick="setDay(true)">🌸 Full Day</button>
+  <button class="toggle-btn inactive" id="btn-rest" onclick="setDay(false)">✨ Light Day</button>
+</div>
+
+<div class="progress-card">
+  <div class="progress-label">
+    <span>Calories consumed</span>
+    <span id="pct-label">0%</span>
+  </div>
+  <div class="progress-bar-bg">
+    <div class="progress-bar-fill" id="cal-bar" style="width:0%"></div>
+  </div>
+  <div class="cal-row">
+    <span class="cal-consumed" id="cal-consumed">0</span>
+    <span class="cal-target" id="cal-target">/ 3090 kcal</span>
+  </div>
+  <div class="remaining-box positive" id="remaining-box">
+    <span class="remaining-label" id="remaining-label">Still need</span>
+    <span class="remaining-val positive" id="remaining-val">3090 kcal</span>
+  </div>
+  <div class="macros-grid">
+    <div class="macro-box">
+      <div class="macro-val" style="color:#ff6eb4" id="m-protein">0</div>
+      <div class="macro-label">Protein</div>
+      <div class="macro-target" id="mt-protein">/ 120g</div>
+      <div class="macro-bar-bg"><div class="macro-bar-fill" id="mb-protein" style="width:0%;background:#ff6eb4"></div></div>
+    </div>
+    <div class="macro-box">
+      <div class="macro-val" style="color:#ffb3d1" id="m-carbs">0</div>
+      <div class="macro-label">Carbs</div>
+      <div class="macro-target" id="mt-carbs">/ 370g</div>
+      <div class="macro-bar-bg"><div class="macro-bar-fill" id="mb-carbs" style="width:0%;background:#ffb3d1"></div></div>
+    </div>
+    <div class="macro-box">
+      <div class="macro-val" style="color:#ff3d8b" id="m-fats">0</div>
+      <div class="macro-label">Fats</div>
+      <div class="macro-target" id="mt-fats">/ 95g</div>
+      <div class="macro-bar-bg"><div class="macro-bar-fill" id="mb-fats" style="width:0%;background:#ff3d8b"></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="meals" id="meals-container"></div>
+
+<div id="done-banner" style="display:none" class="done-banner">
+  <div class="done-icon">🌸✨</div>
+  <div class="done-title">All done for today!</div>
+  <div class="done-sub">Amazing job Malak, you're glowing 💕</div>
+</div>
+
+<div class="tips-card">
+  <div class="tips-title">Key Rules</div>
+  <div class="tip-row"><span class="tip-icon">🥤</span><span class="tip-text">Never skip the shakes — they're 800+ kcal combined, most important meals</span></div>
+  <div class="tip-row"><span class="tip-icon">🍌</span><span class="tip-text">If not gaining after 2 weeks, add an extra tbsp of PB to each shake</span></div>
+  <div class="tip-row"><span class="tip-icon">🍚</span><span class="tip-text">Big rice portion at dinner — don't be shy with carbs</span></div>
+  <div class="tip-row"><span class="tip-icon">💕</span><span class="tip-text">Eat every meal even if not hungry — consistency is everything</span></div>
+  <div class="tip-row"><span class="tip-icon">⚖️</span><span class="tip-text">Weigh yourself once a week, same morning, same time</span></div>
+</div>
+
+<div class="footer">MALAK · DIET PLAN · 2026 🌸</div>
+</div>
+
+<script>
+const MEALS = [
+  {
+    id: 1, name: "Morning Shake", time: "Before Breakfast", emoji: "🥤", color: "#ff6eb4",
+    items: [
+      { name: "Full fat milk (300ml)", protein: 10, carbs: 14, fats: 10, cal: 186 },
+      { name: "1 banana", protein: 1, carbs: 25, fats: 0, cal: 105 },
+      { name: "Peanut butter (2 tbsp)", protein: 8, carbs: 6, fats: 16, cal: 190 },
+      { name: "Honey (1 tbsp)", protein: 0, carbs: 17, fats: 0, cal: 64 },
+      { name: "Oats (50g)", protein: 6, carbs: 34, fats: 3, cal: 190 },
+    ]
+  },
+  {
+    id: 2, name: "Breakfast", time: "8:00 – 9:30 AM", emoji: "🌸", color: "#ffb3d1",
+    items: [
+      { name: "4 Eggs (scrambled or boiled)", protein: 28, carbs: 2, fats: 20, cal: 300 },
+      { name: "Cottage cheese قريش (80g) + tomatoes", protein: 10, carbs: 4, fats: 4, cal: 90 },
+      { name: "3 slices toast with butter", protein: 6, carbs: 39, fats: 9, cal: 261 },
+      { name: "Half avocado", protein: 1, carbs: 6, fats: 11, cal: 120 },
+    ]
+  },
+  {
+    id: 3, name: "Afternoon Snack", time: "3:00 – 4:00 PM", emoji: "✨", color: "#ff3d8b",
+    items: [
+      { name: "Greek yogurt (200g)", protein: 17, carbs: 8, fats: 3, cal: 127 },
+      { name: "Granola (40g)", protein: 4, carbs: 28, fats: 5, cal: 170 },
+      { name: "Honey (1 tbsp)", protein: 0, carbs: 17, fats: 0, cal: 64 },
+      { name: "Peanut butter (2 tbsp)", protein: 8, carbs: 6, fats: 16, cal: 190 },
+      { name: "1 banana", protein: 1, carbs: 25, fats: 0, cal: 105 },
+    ]
+  },
+  {
+    id: 4, name: "Dinner", time: "7:00 – 9:00 PM", emoji: "🍽️", color: "#c084a0",
+    items: [
+      { name: "Rice (300g cooked)", protein: 6, carbs: 66, fats: 0, cal: 300 },
+      { name: "Protein (chicken/meat 200g)", protein: 40, carbs: 0, fats: 8, cal: 240 },
+      { name: "Veggies or salad", protein: 2, carbs: 8, fats: 1, cal: 49 },
+      { name: "Olive oil drizzle (1 tbsp)", protein: 0, carbs: 0, fats: 14, cal: 119 },
+    ]
+  },
+  {
+    id: 5, name: "Night Shake", time: "After Dinner", emoji: "🌙", color: "#ff6eb4",
+    items: [
+      { name: "Full fat milk (300ml)", protein: 10, carbs: 14, fats: 10, cal: 186 },
+      { name: "2 bananas", protein: 2, carbs: 50, fats: 0, cal: 210 },
+      { name: "Peanut butter (2 tbsp)", protein: 8, carbs: 6, fats: 16, cal: 190 },
+      { name: "Honey (1 tbsp)", protein: 0, carbs: 17, fats: 0, cal: 64 },
+      { name: "Oats (40g)", protein: 5, carbs: 27, fats: 3, cal: 152 },
+    ]
+  }
+];
+
+const TARGETS = {
+  full:  { cal: 3090, protein: 120, carbs: 370, fats: 95 },
+  light: { cal: 2200, protein: 100, carbs: 260, fats: 75 }
+};
+
+let isRegular = true;
+let checked = {};
+let expanded = {};
+
+function getTarget() { return isRegular ? TARGETS.full : TARGETS.light; }
+
+function getConsumed() {
+  const c = { cal: 0, protein: 0, carbs: 0, fats: 0 };
+  MEALS.forEach(meal => {
+    if (checked[meal.id]) {
+      meal.items.forEach(item => {
+        c.cal += item.cal; c.protein += item.protein;
+        c.carbs += item.carbs; c.fats += item.fats;
+      });
+    }
+  });
+  return c;
+}
+
+function updateStats() {
+  const c = getConsumed();
+  const t = getTarget();
+  const pct = Math.min((c.cal / t.cal) * 100, 100);
+  const remaining = t.cal - c.cal;
+
+  document.getElementById('cal-consumed').textContent = Math.round(c.cal);
+  document.getElementById('cal-target').textContent = `/ ${t.cal} kcal`;
+  document.getElementById('pct-label').textContent = Math.round(pct) + '%';
+  document.getElementById('cal-bar').style.width = pct + '%';
+
+  const remBox = document.getElementById('remaining-box');
+  const remLabel = document.getElementById('remaining-label');
+  const remVal = document.getElementById('remaining-val');
+  if (remaining >= 0) {
+    remBox.className = 'remaining-box positive';
+    remLabel.textContent = 'Still need';
+    remVal.className = 'remaining-val positive';
+    remVal.textContent = Math.round(remaining) + ' kcal';
+  } else {
+    remBox.className = 'remaining-box negative';
+    remLabel.textContent = 'Over target 🎉';
+    remVal.className = 'remaining-val negative';
+    remVal.textContent = '+' + Math.abs(Math.round(remaining)) + ' kcal';
+  }
+
+  [
+    { id: 'protein' }, { id: 'carbs' }, { id: 'fats' }
+  ].forEach(({ id }) => {
+    const val = Math.round(c[id]);
+    const tgt = t[id];
+    document.getElementById('m-' + id).textContent = val;
+    document.getElementById('mt-' + id).textContent = `/ ${tgt}g`;
+    document.getElementById('mb-' + id).style.width = Math.min((val / tgt) * 100, 100) + '%';
+  });
+
+  const allDone = MEALS.every(m => checked[m.id]);
+  document.getElementById('done-banner').style.display = allDone ? 'block' : 'none';
+}
+
+function renderMeals() {
+  const container = document.getElementById('meals-container');
+  container.innerHTML = '';
+  MEALS.forEach(meal => {
+    const done = !!checked[meal.id];
+    const isOpen = !!expanded[meal.id];
+    const mealCal = meal.items.reduce((a, i) => a + i.cal, 0);
+    const mealProtein = meal.items.reduce((a, i) => a + i.protein, 0);
+
+    const card = document.createElement('div');
+    card.className = 'meal-card' + (done ? ' done' : '');
+    card.style.borderColor = done ? meal.color + '55' : '#2a1020';
+
+    const itemsHtml = meal.items.map(item => `
+      <div class="meal-item">
+        <span class="item-name">${item.name}</span>
+        <div class="item-macros">
+          <span style="color:#ff6eb4">${item.protein}g P</span>
+          <span style="color:#ffb3d1">${item.carbs}g C</span>
+          <span style="color:#7a4060">${item.cal} cal</span>
+        </div>
+      </div>
+    `).join('');
+
+    card.innerHTML = `
+      <div class="meal-row">
+        <button class="check-btn"
+          style="border-color:${done ? meal.color : '#3a1525'}; background:${done ? meal.color : 'transparent'};"
+          onclick="toggleMeal(${meal.id})">
+          ${done ? '✓' : ''}
+        </button>
+        <div class="meal-info" onclick="toggleExpand(${meal.id})">
+          <div class="meal-name-row">
+            <span class="meal-emoji">${meal.emoji}</span>
+            <span class="meal-name ${done ? 'done' : ''}">${meal.name}</span>
+          </div>
+          <div class="meal-time">${meal.time}</div>
+        </div>
+        <div class="meal-cal" onclick="toggleExpand(${meal.id})">
+          <div class="meal-cal-val ${done ? 'done' : ''}" style="color:${meal.color}">${mealCal}</div>
+          <div class="meal-protein">${mealProtein}g P</div>
+        </div>
+        <div class="expand-arrow ${isOpen ? 'open' : ''}" onclick="toggleExpand(${meal.id})">▼</div>
+      </div>
+      ${isOpen ? `<div class="meal-items">${itemsHtml}</div>` : ''}
+    `;
+    container.appendChild(card);
+  });
+  updateStats();
+}
+
+function toggleMeal(id) { checked[id] = !checked[id]; saveState(); renderMeals(); }
+function toggleExpand(id) { expanded[id] = !expanded[id]; renderMeals(); }
+function setDay(regular) {
+  isRegular = regular; checked = {}; expanded = {};
+  document.getElementById('btn-day').className = 'toggle-btn ' + (regular ? 'active' : 'inactive');
+  document.getElementById('btn-rest').className = 'toggle-btn ' + (!regular ? 'active' : 'inactive');
+  saveState(); renderMeals();
+}
+function resetAll() { checked = {}; expanded = {}; saveState(); renderMeals(); }
+function saveState() {
+  try { localStorage.setItem('malak_diet', JSON.stringify({ isRegular, checked })); } catch(e) {}
+}
+function loadState() {
+  try {
+    const s = JSON.parse(localStorage.getItem('malak_diet') || '{}');
+    if (s.checked) checked = s.checked;
+    if (typeof s.isRegular === 'boolean') {
+      isRegular = s.isRegular;
+      document.getElementById('btn-day').className = 'toggle-btn ' + (isRegular ? 'active' : 'inactive');
+      document.getElementById('btn-rest').className = 'toggle-btn ' + (!isRegular ? 'active' : 'inactive');
+    }
+  } catch(e) {}
+}
+loadState();
+renderMeals();
+</script>
+</body>
+</html>
